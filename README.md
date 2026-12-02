@@ -23,4 +23,11 @@ cp .env.example .env   # opcional: preencha com o seu projeto Firebase
 npm run dev
 ```
 
+## Como testar
+O build e os testes rodam no GitHub Actions antes de cada publicação no GitHub Pages.
+
+## Limitações conhecidas
+- A demo publicada roda no modo demonstração: os dados ficam só no navegador de quem usa. A ligação com um projeto Firebase real está pronta no código, mas ainda não configurada.
+- Sem autenticação; num uso real, dados de pacientes exigiriam login e regras de acesso no Firebase.
+
 Projeto do módulo 27 do curso Full Stack Turbo (TipsCode).
